@@ -84,6 +84,10 @@ Executables (`.exe .dll .sys .scr .msi .com`), scripts (`.bat .cmd .ps1 .vbs .js
 - `models/model.pkl` is a joblib (pickle) file. **Only load model files you created yourself**; a malicious pickle can run code when loaded.
 - The app has no real-time protection; it scans only what you point it at.
 
+## License
+
+Released under the [MIT License](LICENSE).
+
 ## Author
 
 Created by **javoh1837-web**.
