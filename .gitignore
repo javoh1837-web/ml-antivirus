@@ -1,0 +1,98 @@
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ==========================================
+# Build & Distribution
+# ==========================================
+build/
+dist/
+wheels/
+pip-wheel-metadata/
+*.spec.bak
+
+# ==========================================
+# IDE & Editors
+# ==========================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Logs & Temporary Files
+# ==========================================
+logs/
+*.log
+*.tmp
+*.bak
+*.old
+*.orig
+
+# ==========================================
+# Local Configuration & Preferences
+# ==========================================
+.env
+.env.*
+!.env.example
+
+data/prefs.json
+data/settings.json
+
+# ==========================================
+# Database
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# Quarantine
+# ==========================================
+quarantine/*
+!quarantine/.gitkeep
+
+# ==========================================
+# Machine Learning / Data Science
+# ==========================================
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Generated datasets
+data/*.csv
+data/*.parquet
+data/*.feather
+
+# Model training artifacts
+*.h5
+*.hdf5
+*.onnx
+*.pt
+*.pth
+*.ckpt
+
+# ==========================================
+# OS
+# ==========================================
+.Trash-*
